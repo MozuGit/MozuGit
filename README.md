@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./Mo.svg" width="256" height="256" /><br>
+<img src="./kipfel.jpg" width="256" height="256" /><br>
 # 魔族陌
 
 <picture>
